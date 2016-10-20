@@ -4,7 +4,9 @@ The **3Dmarkers.txt** is an ascii file containing the position (x,y,z or slice) 
 
 Format of **3Dmarkers.txt** file:
 
-\<index\> \<x position\> \<y position\> \<slice aka z position\>
+**\<index\> \<x position\> \<y position\> \<slice aka z position\>**
+
+**Note:** All the fields above are left padded with spaces. The **\<index\>** column is left padded with 5 spaces.
 
 **Example:**
 
@@ -17,7 +19,7 @@ Format of **3Dmarkers.txt** file:
 
 **Example invocation:**
 
-This command will rotate the markers by **45** degrees (need to check if its rotated clockwise or counter clockwise) using 400x300 as the center point of rotation (0.5 x width and 0.5 x height). The output will be written to **3Dmarkers_rotated45.txt**
+This command will rotate the markers by **45** degrees counter clockwise using 400x300 as the center point of rotation (0.5 x width and 0.5 x height). The output will be written to **3Dmarkers_rotated45.txt**
 
 ```Bash
 rotate_3dmarkers.py 3Dmarkers.txt --angle 45 --outfile 3Dmarkers_rotated45.txt --width 800 --height 600
