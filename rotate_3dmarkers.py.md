@@ -4,6 +4,8 @@ Format of **3Dmarkers.txt** file:
 
 \<index\> \<x position\> \<y position\> \<slice aka z position\>
 
+**Example:**
+
 ```Bash
      1  633.000000  638.000000   12.000000
      2  485.000000  628.000000   12.000000
