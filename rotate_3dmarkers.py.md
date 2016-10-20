@@ -14,3 +14,11 @@ Format of **3Dmarkers.txt** file:
      3  532.000000  582.000000   12.000000
      4  689.000000  677.000000   12.000000
 ```
+
+**Example invocation:**
+
+This command will rotate the markers by 45 degrees (need to check if its rotated clockwise or counter clockwise) with image size of 800x600
+
+```Bash
+rotate_3dmarkers.py 3Dmarkers.txt --angle 45 --outfile 3Dmarkers_rotated45.txt --width 800 --height 600
+```
