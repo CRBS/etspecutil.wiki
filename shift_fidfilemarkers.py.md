@@ -11,11 +11,11 @@ Using [IMOD][imod] tools this script reads in an [IMOD][imod] .fid file to obtai
 
 This example takes this [2Dmarkers_all.fid](data/2Dmarkers_all.fid) file and shifts the marker positions in the x by 100. 
 
-View of (2d markers file here) before shifting
+View of [2Dmarkers_all.fid](data/2Dmarkers_all.fid) in [IMOD][imod] before shifting:
 
 ![Originial Marker Positions](images/shift_fid_orig.png)
 
-View of output of **shift_fidfilemarkers.py** (100shift.fid) after shifting
+View of output of **shift_fidfilemarkers.py** (100shift.fid) after shifting:
 
 ![Marker Positions shifted 100 in X](images/shift_fid_xshift100.png)
 
