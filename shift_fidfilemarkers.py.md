@@ -19,7 +19,7 @@ View of output of **shift_fidfilemarkers.py** (100shift.fid) after shifting:
 
 ![Marker Positions shifted 100 in X](images/shift_fid_xshift100.png)
 
-Command to run:
+#### Command to run:
 
 **NOTE:** To run this [IMOD][imod] must be installed and the [IMOD][imod] commands [model2point][model2point] and [point2model][point2model] must be in your path.
 
