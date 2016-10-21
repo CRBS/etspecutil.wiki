@@ -9,7 +9,7 @@ Using [IMOD][imod] tools this script reads in an [IMOD][imod] .fid file to obtai
 
 ### Example
 
-This example takes this (2d markers file here) file and shifts the marker positions in the x by 100. 
+This example takes this [2Dmarkers_all.fid](data/2Dmarkers_all.fid) file and shifts the marker positions in the x by 100. 
 
 View of (2d markers file here) before shifting
 
